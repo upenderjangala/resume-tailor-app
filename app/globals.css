@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-gray-50 dark:bg-surface-dark text-gray-900 dark:text-gray-100 transition-colors duration-200;
+}
+
+::selection {
+  background-color: rgba(79, 209, 197, 0.35);
+}
+
+* {
+  scrollbar-width: thin;
+}
